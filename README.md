@@ -1,107 +1,61 @@
-# Hi there, I'm Gouse Basha 👋
+ 
+<div align="center">
 
-### Python & Data Engineering | Snowflake | AWS | SQL | Exploring AI Engineering
+# `GOUSE BASHA`
 
-I'm an IT professional with **3+ years of overall IT experience**, passionate about programming, data engineering, automation, and emerging AI technologies.
+### `PYTHON DEVELOPER` · `DATA ENGINEERING` · `AI EXPLORER`
 
-I enjoy solving problems, exploring new technologies, and building practical projects that turn raw data into meaningful insights.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+with+Python+%26+SQL;Exploring+Data+Engineering;Learning+AI+%26+Intelligent+Automation" alt="Typing SVG" />
 
-Currently strengthening my foundations in Python, SQL, Data Engineering, and AI to grow into an AI Engineering role.
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00F7FF)](https://github.com/therealbashaa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](www.linkedin.com/in/therealbasha)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/therealbashaa)
+
+</div>
 
 ---
 
-## 🚀 Technical Skills
+### `// TECH STACK`
 
-**Programming & Query Languages**
-- Python
-- SQL
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql,aws,snowflake,git,github,vscode&theme=dark" />
+</p>
 
-**Data Analysis & Processing**
-- NumPy
-- Pandas
-- Matplotlib
+<p align="center">
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+</p>
 
-**Data Engineering & Cloud**
-- Snowflake
-- AWS S3
-- AWS IAM
-- dbt
-- Apache Airflow
-- ETL / ELT
+### `// FEATURED PROJECT`
 
-**Databases & Analytics**
-- PostgreSQL
-- MySQL
-- Power BI
+**[Personal Finance Data Pipeline](https://github.com/therealbashaa/personal-finance-data-pipeline)**
 
-**Development Tools**
-- Git & GitHub
-- Jupyter Notebook
-- VS Code
+`Python` → `AWS S3` → `Snowflake` → `dbt` → `Power BI`
 
-**Currently Exploring**
+- 4 financial data sources
+- 1,459 transactions processed
+- 18 dbt tests
+- 2 Power BI dashboard pages
+
+### `// CURRENTLY EXPLORING`
+
 - Data Structures & Algorithms
-- Machine Learning fundamentals
-- Generative AI
-- AI Engineering and intelligent automation
+- AI / ML fundamentals
+- Generative AI & AI Agents
 
 ---
 
-## 💻 Featured Projects
+<div align="center">
 
-### 1. Personal Finance Data Pipeline
+### `// CONNECT & COLLABORATE`
 
-An end-to-end data engineering project designed to process personal financial transactions from multiple sources and transform them into meaningful financial insights.
+**Open to learning, building, and connecting with tech professionals.**
 
-**Tech Stack:** Python, AWS S3, Snowflake, dbt, Power BI
+<img src="https://komarev.com/ghpvc/?username=therealbashaa&style=flat-square&color=00F7FF&label=PROFILE+VIEWS" />
 
-**Project Highlights:**
-- Integrated four financial data sources: bank statements, UPI transactions, credit card statements, and online purchases.
-- Used Python for data ingestion and AWS S3 for cloud storage.
-- Loaded data into Snowflake using external stages and COPY INTO.
-- Built analytical data models using dbt.
-- Implemented 18 dbt data quality tests.
-- Created Power BI dashboards for financial analysis.
+**`[ LEARN ] — [ BUILD ] — [ INNOVATE ]`**
 
-**Project Results:**
-- 1,459 transactions processed.
-- 4 dimension tables and 1 fact table.
-- 2 Power BI dashboard pages.
-
-🔗 [View Project on GitHub](https://github.com/therealbashaa/personal-finance-data-pipeline)
-
----
-
-## 🧠 Problem Solving & Continuous Learning
-
-- Completed LeetCode SQL 50.
-- Practising Data Structures and Algorithms using Striver's A2Z DSA Sheet.
-- Practising SQL and Python problem-solving.
-- Exploring data engineering architectures and real-world ETL workflows.
-- Continuously learning how AI can improve productivity and automate workflows.
-
----
-
-## 🎯 Career Interests
-
-I'm particularly interested in:
-
-- Data Engineering
-- Python Development
-- Artificial Intelligence & Machine Learning
-- Generative AI and AI Agents
-- Building intelligent automation solutions
-
-My long-term goal is to become an AI Engineer and contribute to building useful, scalable, real-world AI applications.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, data engineers, AI enthusiasts, and technology professionals to exchange knowledge and explore opportunities.
-
-- GitHub: [@therealbashaa](https://github.com/therealbashaa)
-- LinkedIn: [Add your LinkedIn profile URL](YOUR_LINKEDIN_URL)
-
-**Learn. Build. Solve. Improve. Repeat.** 🚀
-
+</div>
