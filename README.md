@@ -2,7 +2,7 @@
 
 ### Python & Data Engineering | Snowflake | AWS | SQL | Exploring AI Engineering
 
-I'm an IT professional with **2.5+ years of overall IT experience**, passionate about programming, data engineering, automation, and emerging AI technologies.
+I'm an IT professional with **3+ years of overall IT experience**, passionate about programming, data engineering, automation, and emerging AI technologies.
 
 I enjoy solving problems, exploring new technologies, and building practical projects that turn raw data into meaningful insights.
 
