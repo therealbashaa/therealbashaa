@@ -100,8 +100,8 @@ My long-term goal is to become an AI Engineer and contribute to building useful,
 
 I'm always interested in connecting with developers, data engineers, AI enthusiasts, and technology professionals to exchange knowledge and explore opportunities.
 
-- GitHub: (https://github.com/therealbashaa)
-- LinkedIn: (https://linkedin.com/in/therealbasha)
+- GitHub: https://github.com/therealbashaa
+- LinkedIn: https://linkedin.com/in/therealbasha
 
 **Learn. Build. Solve. Improve. Repeat.** 🚀
 
