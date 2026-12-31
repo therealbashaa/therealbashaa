@@ -1,6 +1,6 @@
 # Hi there, I'm Gouse Basha 👋
 
-### Python & Data Engineering | Snowflake | AWS | SQL | Exploring AI Engineering
+### Data Engineer | Snowflake | AWS | SQL | Exploring AI Engineering
 
 I'm an IT professional with **3+ years of overall IT experience**, passionate about programming, data engineering, automation, and emerging AI technologies.
 
